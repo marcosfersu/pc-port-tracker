@@ -91,11 +91,11 @@
     "category": "Nintendo Switch",
     "image": "/ports/zelda-botw.webp",
     "hasRelease": true,
-    "tag": "v0.7.0-beta.1",
-    "title": "Savage Wind Beta 1 (0.7.0-beta.1)",
-    "date": "2026-11-28T23:35:25Z",
-    "url": "https://github.com/Revivedx/SavageWindRecomp/releases/tag/v0.7.0-beta.1",
+    "tag": "nightly",
+    "title": "Nightly 0.7.0-beta.1-nightly.202611291600",
+    "date": "2026-11-29T16:12:01Z",
+    "url": "https://github.com/Revivedx/SavageWindRecomp/releases/tag/nightly",
     "prerelease": true,
-    "isNew": false
+    "isNew": true
   }
 }
