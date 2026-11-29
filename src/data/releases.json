@@ -81,7 +81,7 @@
     "date": "2026-11-28T23:28:46Z",
     "url": "https://github.com/gminustwo/primerecomp/releases/tag/v0.1.4",
     "prerelease": false,
-    "isNew": true
+    "isNew": false
   },
   "zelda-botw": {
     "id": "zelda-botw",
@@ -96,6 +96,6 @@
     "date": "2026-11-28T23:35:25Z",
     "url": "https://github.com/Revivedx/SavageWindRecomp/releases/tag/v0.7.0-beta.1",
     "prerelease": true,
-    "isNew": true
+    "isNew": false
   }
 }
