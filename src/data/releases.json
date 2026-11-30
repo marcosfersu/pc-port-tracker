@@ -92,10 +92,10 @@
     "image": "/ports/zelda-botw.webp",
     "hasRelease": true,
     "tag": "nightly",
-    "title": "Nightly 0.7.0-beta.1-nightly.202611291600",
-    "date": "2026-11-29T16:12:01Z",
+    "title": "Nightly 0.7.0-beta.1-nightly.202611292317",
+    "date": "2026-11-29T23:27:03Z",
     "url": "https://github.com/Revivedx/SavageWindRecomp/releases/tag/nightly",
     "prerelease": true,
-    "isNew": true
+    "isNew": false
   }
 }
