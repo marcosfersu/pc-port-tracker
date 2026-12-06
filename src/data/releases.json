@@ -27,7 +27,7 @@
     "date": "2026-12-06T10:31:03Z",
     "url": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.8.8",
     "prerelease": false,
-    "isNew": true
+    "isNew": false
   },
   "twilight-princess": {
     "id": "twilight-princess",
@@ -92,8 +92,8 @@
     "image": "/ports/zelda-botw.webp",
     "hasRelease": true,
     "tag": "nightly",
-    "title": "Nightly 0.7.0-beta.1-nightly.202612060310",
-    "date": "2026-12-06T03:20:16Z",
+    "title": "Nightly 0.7.0-beta.1-nightly.202612061805",
+    "date": "2026-12-06T18:16:40Z",
     "url": "https://github.com/Revivedx/SavageWindRecomp/releases/tag/nightly",
     "prerelease": true,
     "isNew": false
