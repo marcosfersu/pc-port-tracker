@@ -22,12 +22,12 @@
     "category": "PlayStation 4",
     "image": "/ports/bloodborne.webp",
     "hasRelease": true,
-    "tag": "windows-v1.9.8.7",
-    "title": "Bloodborne PC 1.9.8.7",
-    "date": "2026-12-05T14:38:33Z",
-    "url": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.8.7",
+    "tag": "windows-v1.9.8.8",
+    "title": "Bloodborne PC 1.9.8.8",
+    "date": "2026-12-06T10:31:03Z",
+    "url": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.8.8",
     "prerelease": false,
-    "isNew": false
+    "isNew": true
   },
   "twilight-princess": {
     "id": "twilight-princess",
@@ -92,8 +92,8 @@
     "image": "/ports/zelda-botw.webp",
     "hasRelease": true,
     "tag": "nightly",
-    "title": "Nightly 0.7.0-beta.1-nightly.202612060147",
-    "date": "2026-12-06T01:56:24Z",
+    "title": "Nightly 0.7.0-beta.1-nightly.202612060310",
+    "date": "2026-12-06T03:20:16Z",
     "url": "https://github.com/Revivedx/SavageWindRecomp/releases/tag/nightly",
     "prerelease": true,
     "isNew": false
