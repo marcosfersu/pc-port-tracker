@@ -27,7 +27,7 @@
     "date": "2026-12-08T11:04:06Z",
     "url": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.9",
     "prerelease": false,
-    "isNew": true
+    "isNew": false
   },
   "twilight-princess": {
     "id": "twilight-princess",
@@ -91,11 +91,11 @@
     "category": "Nintendo Switch",
     "image": "/ports/zelda-botw.webp",
     "hasRelease": true,
-    "tag": "nightly",
-    "title": "Nightly 0.7.0-beta.1-nightly.202612081316",
-    "date": "2026-12-08T13:32:37Z",
-    "url": "https://github.com/Revivedx/SavageWindRecomp/releases/tag/nightly",
+    "tag": "v0.7.1-beta.1",
+    "title": "Savage Wind 0.7.1 (0.7.1-beta.1)",
+    "date": "2026-12-09T04:13:39Z",
+    "url": "https://github.com/Revivedx/SavageWindRecomp/releases/tag/v0.7.1-beta.1",
     "prerelease": true,
-    "isNew": false
+    "isNew": true
   }
 }
