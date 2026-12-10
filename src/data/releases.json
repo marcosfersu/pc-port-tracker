@@ -76,12 +76,12 @@
     "category": "Nintendo Switch",
     "image": "/ports/metroid-prime.webp",
     "hasRelease": true,
-    "tag": "v0.2.0",
-    "title": "PrimeRecomp v0.2.0: 144 / 240 fps, the game's own font, Model detail, code-patch mods",
-    "date": "2026-12-03T05:44:07Z",
-    "url": "https://github.com/gminustwo/primerecomp/releases/tag/v0.2.0",
+    "tag": "v0.2.1",
+    "title": "PrimeRecomp v0.2.1: RetroAchievements, beam and visor keys, Steam Deck at 900p",
+    "date": "2026-12-10T07:02:45Z",
+    "url": "https://github.com/gminustwo/primerecomp/releases/tag/v0.2.1",
     "prerelease": false,
-    "isNew": false
+    "isNew": true
   },
   "zelda-botw": {
     "id": "zelda-botw",
@@ -92,10 +92,10 @@
     "image": "/ports/zelda-botw.webp",
     "hasRelease": true,
     "tag": "nightly",
-    "title": "Nightly 0.7.1-beta.1-nightly.202612091742",
-    "date": "2026-12-09T17:56:08Z",
+    "title": "Nightly 0.7.1-beta.1-nightly.202612100628",
+    "date": "2026-12-10T06:38:09Z",
     "url": "https://github.com/Revivedx/SavageWindRecomp/releases/tag/nightly",
     "prerelease": true,
-    "isNew": true
+    "isNew": false
   }
 }
