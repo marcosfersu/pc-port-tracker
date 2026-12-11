@@ -81,7 +81,7 @@
     "date": "2026-12-10T07:02:45Z",
     "url": "https://github.com/gminustwo/primerecomp/releases/tag/v0.2.1",
     "prerelease": false,
-    "isNew": true
+    "isNew": false
   },
   "zelda-botw": {
     "id": "zelda-botw",
@@ -92,8 +92,8 @@
     "image": "/ports/zelda-botw.webp",
     "hasRelease": true,
     "tag": "nightly",
-    "title": "Nightly 0.7.1-beta.1-nightly.202612100628",
-    "date": "2026-12-10T06:38:09Z",
+    "title": "Nightly 0.7.1-beta.1-nightly.202612102312",
+    "date": "2026-12-10T23:30:25Z",
     "url": "https://github.com/Revivedx/SavageWindRecomp/releases/tag/nightly",
     "prerelease": true,
     "isNew": false
