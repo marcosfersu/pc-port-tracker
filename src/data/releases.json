@@ -66,7 +66,7 @@
     "date": "2026-12-15T03:07:43Z",
     "url": "https://github.com/FelipePrado0/SpartanPort/releases/tag/windows-v3.3.0",
     "prerelease": false,
-    "isNew": true
+    "isNew": false
   },
   "metroid-prime": {
     "id": "metroid-prime",
@@ -92,8 +92,8 @@
     "image": "/ports/zelda-botw.webp",
     "hasRelease": true,
     "tag": "nightly",
-    "title": "Nightly 0.7.1-beta.1-nightly.202612151329",
-    "date": "2026-12-15T13:40:28Z",
+    "title": "Nightly 0.7.1-beta.1-nightly.202612160127",
+    "date": "2026-12-16T01:39:03Z",
     "url": "https://github.com/Revivedx/SavageWindRecomp/releases/tag/nightly",
     "prerelease": true,
     "isNew": false
