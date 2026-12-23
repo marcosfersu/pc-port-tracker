@@ -7,12 +7,12 @@
     "category": "Nintendo Switch 2",
     "image": "/ports/dkb.webp",
     "hasRelease": true,
-    "tag": "v0.7.1",
-    "title": "DKB Recomp v0.7.1",
-    "date": "2026-12-17T15:27:34Z",
-    "url": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.1",
+    "tag": "v0.7.3",
+    "title": "DKB Recomp v0.7.3",
+    "date": "2026-12-23T06:30:41Z",
+    "url": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.3",
     "prerelease": false,
-    "isNew": false
+    "isNew": true
   },
   "bloodborne": {
     "id": "bloodborne",
