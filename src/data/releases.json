@@ -12,7 +12,7 @@
     "date": "2026-12-23T06:30:41Z",
     "url": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.3",
     "prerelease": false,
-    "isNew": true
+    "isNew": false
   },
   "bloodborne": {
     "id": "bloodborne",
@@ -92,8 +92,8 @@
     "image": "/ports/zelda-botw.webp",
     "hasRelease": true,
     "tag": "nightly",
-    "title": "Nightly 0.7.2-beta.1-nightly.202612210126",
-    "date": "2026-12-21T01:36:47Z",
+    "title": "Nightly 0.7.2-beta.1-nightly.202612231220",
+    "date": "2026-12-23T12:31:38Z",
     "url": "https://github.com/Revivedx/SavageWindRecomp/releases/tag/nightly",
     "prerelease": true,
     "isNew": false
