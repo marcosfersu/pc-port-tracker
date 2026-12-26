@@ -46,12 +46,12 @@
     "category": "Nintendo Wii",
     "image": "/ports/mario-galaxy.webp",
     "hasRelease": true,
-    "tag": "v2.0.0-beta.1",
-    "title": "Nebula 2.0.0-beta.1",
-    "date": "2026-11-23T23:15:40Z",
-    "url": "https://github.com/keepvaibin/nebula/releases/tag/v2.0.0-beta.1",
+    "tag": "v2.0.0",
+    "title": "Nebula 2.0.0",
+    "date": "2026-12-26T06:01:46Z",
+    "url": "https://github.com/keepvaibin/nebula/releases/tag/v2.0.0",
     "prerelease": false,
-    "isNew": false
+    "isNew": true
   },
   "gow-3": {
     "id": "gow-3",
