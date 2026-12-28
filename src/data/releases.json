@@ -61,12 +61,12 @@
     "category": "PlayStation 4",
     "image": "/ports/gow-3.webp",
     "hasRelease": true,
-    "tag": "windows-v3.3.0",
-    "title": "SpartanPort 3.3.0",
-    "date": "2026-12-15T03:07:43Z",
-    "url": "https://github.com/FelipePrado0/SpartanPort/releases/tag/windows-v3.3.0",
+    "tag": "windows-v3.4.0",
+    "title": "SpartanPort 3.4.0",
+    "date": "2026-12-28T02:32:26Z",
+    "url": "https://github.com/FelipePrado0/SpartanPort/releases/tag/windows-v3.4.0",
     "prerelease": false,
-    "isNew": false
+    "isNew": true
   },
   "metroid-prime": {
     "id": "metroid-prime",
