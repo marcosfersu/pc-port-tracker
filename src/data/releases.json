@@ -22,12 +22,12 @@
     "category": "PlayStation 4",
     "image": "/ports/bloodborne.webp",
     "hasRelease": true,
-    "tag": "windows-v1.9.9",
-    "title": "Bloodborne PC 1.9.9",
-    "date": "2026-12-08T11:04:06Z",
-    "url": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.9",
+    "tag": "windows-v1.9.10",
+    "title": "Bloodborne PC 1.9.10",
+    "date": "2026-12-31T21:47:08Z",
+    "url": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.10",
     "prerelease": false,
-    "isNew": false
+    "isNew": true
   },
   "twilight-princess": {
     "id": "twilight-princess",
