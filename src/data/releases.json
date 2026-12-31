@@ -51,7 +51,7 @@
     "date": "2026-12-30T20:56:01Z",
     "url": "https://github.com/keepvaibin/nebula/releases/tag/v2.1.0",
     "prerelease": false,
-    "isNew": true
+    "isNew": false
   },
   "gow-3": {
     "id": "gow-3",
@@ -92,8 +92,8 @@
     "image": "/ports/zelda-botw.webp",
     "hasRelease": true,
     "tag": "nightly",
-    "title": "Nightly 0.7.3-beta.1-nightly.202612292221",
-    "date": "2026-12-29T22:32:58Z",
+    "title": "Nightly 0.7.3-beta.1-nightly.202612310118",
+    "date": "2026-12-31T01:28:23Z",
     "url": "https://github.com/Revivedx/SavageWindRecomp/releases/tag/nightly",
     "prerelease": true,
     "isNew": false
