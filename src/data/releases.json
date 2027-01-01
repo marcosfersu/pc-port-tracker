@@ -76,12 +76,12 @@
     "category": "Nintendo Switch",
     "image": "/ports/metroid-prime.webp",
     "hasRelease": true,
-    "tag": "v0.2.4",
-    "title": "PrimeRecomp v0.2.4: Stereoscopic 3D, mouse in the pause screens, black models fixed",
-    "date": "2026-12-27T07:31:27Z",
-    "url": "https://github.com/gminustwo/primerecomp/releases/tag/v0.2.4",
+    "tag": "v1.0.0",
+    "title": "Reprimed v1.0.0",
+    "date": "2027-01-01T05:15:14Z",
+    "url": "https://github.com/gminustwo/reprimed/releases/tag/v1.0.0",
     "prerelease": false,
-    "isNew": false
+    "isNew": true
   },
   "zelda-botw": {
     "id": "zelda-botw",
