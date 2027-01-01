@@ -7,12 +7,12 @@
     "category": "Nintendo Switch 2",
     "image": "/ports/dkb.webp",
     "hasRelease": true,
-    "tag": "v0.7.3",
-    "title": "DKB Recomp v0.7.3",
-    "date": "2026-12-23T06:30:41Z",
-    "url": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.3",
+    "tag": "v0.7.4",
+    "title": "DKB Recomp v0.7.4",
+    "date": "2027-01-01T17:20:42Z",
+    "url": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.4",
     "prerelease": false,
-    "isNew": false
+    "isNew": true
   },
   "bloodborne": {
     "id": "bloodborne",
@@ -81,7 +81,7 @@
     "date": "2027-01-01T05:15:14Z",
     "url": "https://github.com/gminustwo/reprimed/releases/tag/v1.0.0",
     "prerelease": false,
-    "isNew": true
+    "isNew": false
   },
   "zelda-botw": {
     "id": "zelda-botw",
