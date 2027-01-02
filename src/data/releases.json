@@ -12,7 +12,7 @@
     "date": "2027-01-01T17:20:42Z",
     "url": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.4",
     "prerelease": false,
-    "isNew": true
+    "isNew": false
   },
   "bloodborne": {
     "id": "bloodborne",
@@ -22,12 +22,12 @@
     "category": "PlayStation 4",
     "image": "/ports/bloodborne.webp",
     "hasRelease": true,
-    "tag": "windows-v1.9.10",
-    "title": "Bloodborne PC 1.9.10",
-    "date": "2026-12-31T21:47:08Z",
-    "url": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.10",
+    "tag": "windows-v1.9.11",
+    "title": "Bloodborne PC 1.9.11",
+    "date": "2027-01-01T19:50:26Z",
+    "url": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.11",
     "prerelease": false,
-    "isNew": false
+    "isNew": true
   },
   "twilight-princess": {
     "id": "twilight-princess",
@@ -76,12 +76,12 @@
     "category": "Nintendo Switch",
     "image": "/ports/metroid-prime.webp",
     "hasRelease": true,
-    "tag": "v1.0.0",
-    "title": "Reprimed v1.0.0",
-    "date": "2027-01-01T05:15:14Z",
-    "url": "https://github.com/gminustwo/reprimed/releases/tag/v1.0.0",
+    "tag": "v1.0.1",
+    "title": "Reprimed v1.0.1",
+    "date": "2027-01-01T21:00:34Z",
+    "url": "https://github.com/gminustwo/reprimed/releases/tag/v1.0.1",
     "prerelease": false,
-    "isNew": false
+    "isNew": true
   },
   "zelda-botw": {
     "id": "zelda-botw",
