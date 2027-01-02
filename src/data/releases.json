@@ -27,7 +27,7 @@
     "date": "2027-01-01T19:50:26Z",
     "url": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.11",
     "prerelease": false,
-    "isNew": true
+    "isNew": false
   },
   "twilight-princess": {
     "id": "twilight-princess",
@@ -81,7 +81,7 @@
     "date": "2027-01-01T21:00:34Z",
     "url": "https://github.com/gminustwo/reprimed/releases/tag/v1.0.1",
     "prerelease": false,
-    "isNew": true
+    "isNew": false
   },
   "zelda-botw": {
     "id": "zelda-botw",
